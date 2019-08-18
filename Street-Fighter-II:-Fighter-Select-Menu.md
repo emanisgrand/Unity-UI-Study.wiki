@@ -29,3 +29,5 @@ Player img profile
 
 ![](https://i.kinja-img.com/gawker-media/image/upload/s--kMYbNdYn--/c_fill,fl_progressive,g_center,h_900,q_80,w_1600/wu5aotqggoukwl6qi1uh.jpg)
 _world map_
+
+The Input Field component has a Carat Blink Rate feature that might be useful for the character selection highlight. 
