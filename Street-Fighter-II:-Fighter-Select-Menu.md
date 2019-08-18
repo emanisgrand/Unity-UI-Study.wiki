@@ -1,3 +1,5 @@
+![](http://www.godisageek.com/wp-content/uploads/sf2-world-map.jpg)
+
 ## Static Elements:
 1. The map
 2. P1 
