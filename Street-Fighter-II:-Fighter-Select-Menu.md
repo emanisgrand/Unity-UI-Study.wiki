@@ -1,0 +1,19 @@
+## Static Elements:
+1. The map
+2. P1 
+
+## Selectable objects:
+1. Twelve Characters on a grid 
+2. Slight padding with gray background
+
+## Dynamic things
+1. Character Name displays when hovered over
+2. Origin country selected when character form that country is hovered over
+
+When the character is selected:
+A plane will fly from the character's origin country to a random location.
+An audio event says the name of the country that is flown to.
+[This Mix & Jam tutorial](https://www.youtube.com/watch?v=sCK4u5ol3xw) on how the Mario Odyssey kingdom map works. 
+
+
+## Stretch goal: P2 functionality.
