@@ -20,3 +20,5 @@ And [this video on bezier curves in Unity](https://www.youtube.com/watch?v=Xwj8_
 
 
 ## Stretch goal: P2 functionality.
+
+## [All sound effects](https://www.youtube.com/watch?v=axV4iFiuDmE)
