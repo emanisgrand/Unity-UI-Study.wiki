@@ -23,5 +23,6 @@ And [this video on bezier curves in Unity](https://www.youtube.com/watch?v=Xwj8_
 
 ## [All sound effects](https://www.youtube.com/watch?v=axV4iFiuDmE)
 
-Profile imgs
+Player img profile
 ![](https://www.purposegames.com/images/games/background/260/260613.gif)
+- *for 2P, flip the image on the x axis before pulling it onto the screen
