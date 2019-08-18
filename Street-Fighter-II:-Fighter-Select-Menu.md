@@ -16,6 +16,7 @@ When the character is selected:
 A plane will fly from the character's origin country to a random location.
 An audio event says the name of the country that is flown to.
 [This Mix & Jam tutorial](https://www.youtube.com/watch?v=sCK4u5ol3xw) on how the Mario Odyssey kingdom map works. 
+And [this video on bezier curves in Unity](https://www.youtube.com/watch?v=Xwj8_z9OrFw) might be useful although it is about 3D curves.
 
 
 ## Stretch goal: P2 functionality.
