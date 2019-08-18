@@ -26,3 +26,6 @@ And [this video on bezier curves in Unity](https://www.youtube.com/watch?v=Xwj8_
 Player img profile
 ![](https://www.purposegames.com/images/games/background/260/260613.gif)
 - *for 2P, flip the image on the x axis before pulling it onto the screen
+
+![](https://i.kinja-img.com/gawker-media/image/upload/s--kMYbNdYn--/c_fill,fl_progressive,g_center,h_900,q_80,w_1600/wu5aotqggoukwl6qi1uh.jpg)
+_world map_
